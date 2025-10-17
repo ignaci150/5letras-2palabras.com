@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitación: Nuestra Culpa</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #fde2e4, #fad2e1, #e2ece9);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background-color: #ffffffcc;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 30px 20px;
+      width: 90%;
+      max-width: 400px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .title {
+      color: #8e9aaf;
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    .movie {
+      color: #b56576;
+      font-size: 1.6rem;
+      margin-bottom: 15px;
+    }
+
+    .intro {
+      color: #555;
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .details {
+      background-color: #fff0f3;
+      border-radius: 15px;
+      padding: 15px;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
+      text-decoration: none;
+      color: white;
+      padding: 12px;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .trailer {
+      background-color: #f28482;
+    }
+
+    .confirm {
+      background-color: #84a59d;
+    }
+
+    footer {
+      margin-top: 20px;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    .small {
+      font-size: 0.8rem;
+      color: #888;
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 25px 15px; }
+      .title { font-size: 1.5rem; }
+      .movie { font-size: 1.3rem; }
+      .intro { font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="title">✨ Invitación Especial ✨</h1>
+      <h2 class="movie">🎬 “Nuestra Culpa”</h2>
+    </header>
+
+    <section class="content">
+      <p class="intro">
+        Te invito a compartir una noche especial viendo la nueva película 
+        <b>“Nuestra Culpa”</b> 💕 </p>
+
+      <div class="details">
+        <p><b>📅 Fecha:</b> Viernes 18 de Octubre</p>
+        <p><b>🕒 Hora:</b> 22:30 hs</p>
+        <p><b>📍 Lugar:</b> "En la pieza" 💖</p>
+      </div>
+
+      <div class="buttons">
+        <a href="https://youtu.be/g4rcFcbYGv8?si=HIwQoRmmWVz8UkQ0" target="_blank" class="btn trailer">🎥 Ver Trailer</a>
+        <a href="https://t.me/iqqtm?text=una%20peli" target="_blank" class="btn confirm">💌 Confirmar Asistencia</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Con cariño: <b> Ale 💕</b> </p>
+      <p class="small">Hecho con esperanza y amor para vos 🌷</p>
+    </footer>
+  </div>
+</body>
+</html>
